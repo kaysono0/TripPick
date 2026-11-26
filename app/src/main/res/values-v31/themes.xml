@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- API 31+ splash screen. Must repeat the base Theme.SweepPhoto items because this style
+         completely replaces the values/themes.xml definition, and the splash attributes are only
+         available from API 31. The splash is a plain paper field: the animated icon points at a
+         transparent drawable because removing the attribute entirely makes the system fall back
+         to the launcher icon. No branding image. -->
+    <style name="Theme.SweepPhoto" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FAF9F6</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <!-- Paper splash surface: dark system bar icons read correctly on it.
+             MainActivity.enableEdgeToEdge() keeps the app's light-mode bars afterwards. -->
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowSplashScreenBackground">@color/splash_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_icon_blank</item>
+    </style>
+</resources>

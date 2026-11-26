@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ splash screen: a plain warm paper field, no mark. Matches default Warm Modern
+         background so the splash, the app window and the HarmonyOS starting window share one surface. -->
+    <color name="splash_background">#FAF9F6</color>
+</resources>

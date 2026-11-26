@@ -1,0 +1,16 @@
+# Copy this file to `local.properties` if you want to customize local SDK path or optional services.
+# Leaving all optional fields empty builds a 100% offline app with zero network reporting.
+
+# Android SDK location (normally generated automatically by Android Studio)
+# sdk.dir=/path/to/Android/sdk
+
+# Optional: Feedback mail recipient (opened via device mail app, never uploaded by the app)
+# feedbackEmail=feedback@example.com
+
+# Optional: HTTPS rating submission endpoint (leave blank to disable remote rating upload)
+# ratingEndpoint=https://example.com/api/trippick/feedback
+
+# Optional: Alibaba Cloud EMAS crash analysis credentials (leave blank to keep crash upload disabled)
+# emasAppKey=
+# emasAppSecret=
+# emasRsaPublicKey=

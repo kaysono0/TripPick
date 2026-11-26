@@ -1,0 +1,31 @@
+# Local OS / editor files
+.DS_Store
+.idea/
+*.iml
+
+# Android / Kotlin / Gradle generated output
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.cxx/
+.externalNativeBuild/
+
+# Secrets and local signing material
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Local scratch, captures and private media
+.local/
+artifacts/
+test-data/
+
+# Python tooling
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Debug-only golden harness; not packaged into release builds. -->
+    <application>
+        <activity
+            android:name=".debug.AnalysisGoldenActivity"
+            android:exported="true"
+            android:theme="@style/Theme.SweepPhoto" />
+        <activity
+            android:name=".debug.EyeGoldenActivity"
+            android:exported="true"
+            android:theme="@style/Theme.SweepPhoto" />
+    </application>
+
+</manifest>

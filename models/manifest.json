@@ -1,0 +1,378 @@
+{
+  "schema_version": 1,
+  "purpose": "SWP-001 first integration selection; Android and photo quality not yet validated",
+  "models": [
+    {
+      "id": "mobilenet_v3_small",
+      "url": "https://storage.googleapis.com/mediapipe-models/image_embedder/mobilenet_v3_small/float32/1/mobilenet_v3_small.tflite",
+      "file": "mobilenet_v3_small.tflite",
+      "bytes": 4117670,
+      "sha256": "bbbb4c51a55a53905af1daec995ca1aae355046f8839bb8c9f5ce9271394bc40",
+      "tensors": {
+        "inputs": [
+          {
+            "name": "serving_default_inputs:0",
+            "shape": [
+              1,
+              224,
+              224,
+              3
+            ],
+            "dtype": "FLOAT32"
+          }
+        ],
+        "outputs": [
+          {
+            "name": "StatefulPartitionedCall:0",
+            "shape": [
+              1,
+              1024
+            ],
+            "dtype": "FLOAT32"
+          }
+        ],
+        "operators": [
+          "ADD",
+          "AVERAGE_POOL_2D",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "HARD_SWISH",
+          "MEAN",
+          "MUL",
+          "RESHAPE",
+          "SUB"
+        ],
+        "metadata": [
+          "min_runtime_version",
+          "TFLITE_METADATA"
+        ]
+      },
+      "role": "first_android_integration",
+      "android_validated": false,
+      "desktop_smoke": "passed: Python MediaPipe 1.1.1, macOS arm64, CPU, official public fixture",
+      "evidence": "docs/evidence/algorithm-probe-20261015.json",
+      "metadata": {
+        "name": "MobileNetV3 image classifier",
+        "version": "1",
+        "author": "MediaPipe",
+        "license": "Apache License. Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.",
+        "input_normalization": [
+          {
+            "mean": [
+              0.0
+            ],
+            "std": [
+              255.0
+            ]
+          }
+        ]
+      },
+      "task_options": {
+        "running_mode": "IMAGE",
+        "delegate": "CPU",
+        "l2_normalize": true,
+        "quantize": false
+      }
+    },
+    {
+      "id": "mobilenet_v3_large",
+      "url": "https://storage.googleapis.com/mediapipe-models/image_embedder/mobilenet_v3_large/float32/1/mobilenet_v3_large.tflite",
+      "file": "mobilenet_v3_large.tflite",
+      "bytes": 10889458,
+      "sha256": "11af3c560dfeed7737cb4c03c23bf52a8403020784192d4dea0b74862a12828d",
+      "tensors": {
+        "inputs": [
+          {
+            "name": "serving_default_inputs:0",
+            "shape": [
+              1,
+              224,
+              224,
+              3
+            ],
+            "dtype": "FLOAT32"
+          }
+        ],
+        "outputs": [
+          {
+            "name": "StatefulPartitionedCall:0",
+            "shape": [
+              1,
+              1280
+            ],
+            "dtype": "FLOAT32"
+          }
+        ],
+        "operators": [
+          "ADD",
+          "AVERAGE_POOL_2D",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "HARD_SWISH",
+          "MEAN",
+          "MUL",
+          "RESHAPE",
+          "SUB"
+        ],
+        "metadata": [
+          "min_runtime_version",
+          "TFLITE_METADATA"
+        ]
+      },
+      "role": "offline_comparator",
+      "android_validated": false,
+      "desktop_smoke": "passed: Python MediaPipe 1.1.1, macOS arm64, CPU, official public fixture",
+      "evidence": "docs/evidence/algorithm-probe-20261015.json",
+      "metadata": {
+        "name": "MobileNetV3 image classifier",
+        "version": "1",
+        "author": "MediaPipe",
+        "license": "Apache License. Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.",
+        "input_normalization": [
+          {
+            "mean": [
+              0.0
+            ],
+            "std": [
+              255.0
+            ]
+          }
+        ]
+      },
+      "task_options": {
+        "running_mode": "IMAGE",
+        "delegate": "CPU",
+        "l2_normalize": true,
+        "quantize": false
+      }
+    },
+    {
+      "id": "face_landmarker",
+      "url": "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task",
+      "file": "face_landmarker.task",
+      "bytes": 3758596,
+      "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+      "components": {
+        "face_detector.tflite": {
+          "inputs": [
+            {
+              "name": "input",
+              "shape": [
+                1,
+                128,
+                128,
+                3
+              ],
+              "dtype": "FLOAT32"
+            }
+          ],
+          "outputs": [
+            {
+              "name": "regressors",
+              "shape": [
+                1,
+                896,
+                16
+              ],
+              "dtype": "FLOAT32"
+            },
+            {
+              "name": "classificators",
+              "shape": [
+                1,
+                896,
+                1
+              ],
+              "dtype": "FLOAT32"
+            }
+          ],
+          "operators": [
+            "ADD",
+            "CONCATENATION",
+            "CONV_2D",
+            "DEPTHWISE_CONV_2D",
+            "DEQUANTIZE",
+            "MAX_POOL_2D",
+            "PAD",
+            "RELU",
+            "RESHAPE"
+          ],
+          "metadata": [
+            "TFLITE_METADATA"
+          ]
+        },
+        "face_landmarks_detector.tflite": {
+          "inputs": [
+            {
+              "name": "input_12",
+              "shape": [
+                1,
+                256,
+                256,
+                3
+              ],
+              "dtype": "FLOAT32"
+            }
+          ],
+          "outputs": [
+            {
+              "name": "Identity",
+              "shape": [
+                1,
+                1,
+                1,
+                1434
+              ],
+              "dtype": "FLOAT32"
+            },
+            {
+              "name": "Identity_1",
+              "shape": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "dtype": "FLOAT32"
+            },
+            {
+              "name": "Identity_2",
+              "shape": [
+                1,
+                1
+              ],
+              "dtype": "FLOAT32"
+            }
+          ],
+          "operators": [
+            "ADD",
+            "CONV_2D",
+            "DEPTHWISE_CONV_2D",
+            "DEQUANTIZE",
+            "LOGISTIC",
+            "MAX_POOL_2D",
+            "PAD",
+            "PRELU",
+            "RESHAPE"
+          ],
+          "metadata": [
+            "min_runtime_version",
+            "CONVERSION_METADATA",
+            "TFLITE_METADATA"
+          ]
+        },
+        "face_blendshapes.tflite": {
+          "inputs": [
+            {
+              "name": "serving_default_input_points:0",
+              "shape": [
+                1,
+                146,
+                2
+              ],
+              "dtype": "FLOAT32"
+            }
+          ],
+          "outputs": [
+            {
+              "name": "StatefulPartitionedCall:0",
+              "shape": [
+                52
+              ],
+              "dtype": "FLOAT32"
+            }
+          ],
+          "operators": [
+            "ADD",
+            "CONCATENATION",
+            "CONV_2D",
+            "DEQUANTIZE",
+            "DIV",
+            "LOGISTIC",
+            "MEAN",
+            "MUL",
+            "NEG",
+            "RESHAPE",
+            "RSQRT",
+            "SQRT",
+            "SQUARED_DIFFERENCE",
+            "STRIDED_SLICE",
+            "SUB",
+            "SUM",
+            "TRANSPOSE"
+          ],
+          "metadata": [
+            "min_runtime_version",
+            "CONVERSION_METADATA"
+          ]
+        }
+      },
+      "role": "first_android_integration",
+      "android_validated": false,
+      "desktop_smoke": "passed: Python MediaPipe 1.1.1, macOS arm64, CPU, official public fixture",
+      "evidence": "docs/evidence/algorithm-probe-20261015.json",
+      "task_options": {
+        "running_mode": "IMAGE",
+        "delegate": "CPU",
+        "num_faces": 10,
+        "output_face_blendshapes": true
+      },
+      "license_note": "Face model cards state Apache-2.0; see docs/ALGORITHM_CANDIDATES.md"
+    },
+    {
+      "id": "blaze_face_full_range",
+      "url": "https://storage.googleapis.com/mediapipe-models/face_detector/blaze_face_full_range/float32/1/blaze_face_full_range.tflite",
+      "file": "blaze_face_full_range.tflite",
+      "bytes": 1083786,
+      "sha256": "3698b18f063835bc609069ef052228fbe86d9c9a6dc8dcb7c7c2d69aed2b181b",
+      "tensors": {
+        "inputs": [
+          {
+            "name": "input",
+            "shape": [1, 192, 192, 3],
+            "dtype": "FLOAT32"
+          }
+        ],
+        "outputs": [
+          {
+            "name": "reshaped_regressor_face_4",
+            "shape": [1, 2304, 16],
+            "dtype": "FLOAT32"
+          },
+          {
+            "name": "reshaped_classifier_face_4",
+            "shape": [1, 2304, 1],
+            "dtype": "FLOAT32"
+          }
+        ],
+        "operators": [
+          "ADD",
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "DEQUANTIZE",
+          "MAX_POOL_2D",
+          "PAD",
+          "RELU",
+          "RESHAPE",
+          "RESIZE_BILINEAR"
+        ]
+      },
+      "role": "phase_b_face_predetection",
+      "evidence": "docs/evidence/option2-blazeface-mac-gate-20261119.json",
+      "task_options": {
+        "running_mode": "IMAGE",
+        "delegate": "CPU",
+        "min_detection_confidence": 0.5,
+        "min_suppression_threshold": 0.3
+      },
+      "license_note": "Apache-2.0 (MediaPipe BlazeFace Full Range model card)"
+    }
+  ],
+  "fixture": {
+    "url": "https://storage.googleapis.com/mediapipe-assets/portrait.jpg",
+    "file": "portrait.jpg",
+    "sha256": "a6f11efaa834706db23f275b6115058fa87fc7f14362681e6abe14e82749de3e",
+    "bytes": 176561,
+    "source": "https://github.com/google-ai-edge/mediapipe/blob/7dd8fe00c17e7732818ea1406c4fb64beb237e6c/mediapipe/tasks/python/test/vision/face_landmarker_test.py"
+  }
+}

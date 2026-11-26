@@ -1,0 +1,48 @@
+SweepPhoto analysis model assets — provenance and licenses
+==========================================================
+
+1) models/mobilenet_v3_large.tflite
+   SHA-256: 11af3c560dfeed7737cb4c03c23bf52a8403020784192d4dea0b74862a12828d
+   Source: MediaPipe Image Embedder (MobileNetV3-large) model, as pinned by the
+   project probe; weights distributed with the MediaPipe/TensorFlow model family.
+   License: Apache-2.0 (model family; see MediaPipe/TensorFlow license terms).
+   Used for: 1024-px sRGB image embedding (1280-d, L2-normalized).
+
+2) models/nima.tflite
+   SHA-256: 2b840d614b70469ca63b3b119c85b909f9606f67c1ef37a2ebba9fcb9abac26e
+   Source: NIMA (idealo/image-quality-assessment, Apache-2.0 code) converted to
+   float32 TFLite for on-device inference; conversion and provenance recorded in
+   docs/NIMA_DEPLOYMENT.md and docs/NIMA_ANDROID_VALIDATION.md.
+   License: upstream repository is Apache-2.0; no separate weight license file was
+   found. Distribution of the weights must be re-checked before public release
+   (see docs/NIMA_DEPLOYMENT.md §许可与维护边界).
+   Used for: 224-px aesthetic distribution (10 bins) and weighted mean.
+
+3) analysis/srgb.icc
+   SHA-256: f31a892b0de64041cad75f7ddac0ae454f63507db903c9fb76832ee0dc32f454
+   Source: serialized sRGB profile generated with Pillow ImageCms.createProfile('sRGB')
+   for the probe golden reference; the native transformer creates its sRGB profile
+   in memory, so this file is only passed for provenance/JNI compatibility.
+
+4) lib/arm64-v8a/liblargenative.so
+   SHA-256: 253277ec64010653586c49028b455cdab219753a2fd5fddc66c528e3688d01a8
+   Built from android/nima-probe/native (LittleCMS 2.19 + Pillow 12.3.0 shim,
+   Apache-2.0/HPND licenses in this directory) with Android NDK r27d.
+
+5) models/face_landmarker.task
+   SHA-256: 64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff
+   Source: MediaPipe Face Landmarker task bundle (face_landmarker.task), as pinned
+   by the S1/S2 Mac and P60 probes; fetched from the official MediaPipe model
+   distribution and hash-locked in scripts/defect-eval-requirements.txt.
+   License: Apache-2.0 (MediaPipe model family; see MediaPipe/TensorFlow terms).
+   Used for: Phase B eye-state & face-landmark evaluation on 2.4x BlazeFace
+   ROIs (with direct fallback on empty ROI; RunningMode.IMAGE, CPU, numFaces=10,
+   outputFaceBlendshapes=true).
+
+6) models/blaze_face_full_range.tflite
+   SHA-256: 3698b18f063835bc609069ef052228fbe86d9c9a6dc8dcb7c7c2d69aed2b181b
+   Source: MediaPipe BlazeFace full-range face detector (1,083,786 bytes),
+   dense variant selected over sparse under ADR-0017 / ADR-0027.
+   License: Apache-2.0 (MediaPipe Face Detection model family).
+   Used for: Phase B full-frame face pre-detection on 1024-px analysis previews
+   prior to 2.4x ROI crop extraction (RunningMode.IMAGE, CPU).

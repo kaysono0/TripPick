@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">拾途</string>
+
+    <!-- Permission -->
+    <string name="permission_title">允许访问照片和视频</string>
+    <string name="permission_body">拾途只在本机整理照片；视频仅用于识别动态照片。照片不会上传，清理前仍需你确认。</string>
+    <string name="permission_allow">允许访问</string>
+    <string name="permission_retry">重试</string>
+    <string name="permission_open_settings">去设置授权</string>
+    <string name="permission_partial_banner">目前只能看到你授权的照片和视频</string>
+    <string name="permission_expand_scope">扩大照片范围</string>
+
+    <!-- Home / date index -->
+    <string name="home_indexing">正在建立相册索引… 已索引 %1$d 张</string>
+    <string name="home_index_failed">索引失败：%1$s</string>
+    <string name="home_retry">重试</string>
+    <string name="home_refresh">刷新</string>
+    <string name="home_empty_title">还没有可整理的照片</string>
+    <string name="home_empty_body">从系统相册导入照片后刷新</string>
+    <string name="home_showcase_open">查看精选照片</string>
+    <string name="home_showcase_position">精选 %1$d / %2$d</string>
+
+    <!-- Grid / pager -->
+    <string name="photo_count">%1$d 张</string>
+    <string name="photo_content_description">第 %1$d 张，共 %2$d 张</string>
+    <string name="preview_position">第 %1$d 张 / 共 %2$d 张</string>
+    <string name="preview_loading">加载中</string>
+    <string name="preview_missing">照片暂不可见</string>
+    <string name="preview_unreadable">无法读取</string>
+    <string name="back">返回</string>
+
+    <!-- Staged-deletion workspace (ADR-0010): delete = stage into pending, stay on page -->
+    <string name="workspace_similar_title">相似照片</string>
+    <string name="workspace_top_meta">%1$s · %2$d 组 · %3$d 张</string>
+    <string name="workspace_top_meta_suffix">%1$d 组 · %2$d 张</string>
+    <string name="workspace_group_meta">%1$d 张</string>
+    <string name="workspace_seg_loose">较宽松</string>
+    <string name="workspace_seg_similar">相似</string>
+    <string name="workspace_seg_strict">高度相似</string>
+    <string name="workspace_analyzing">分析中 %1$d / %2$d</string>
+    <string name="workspace_loading">正在加载中…</string>
+    <string name="workspace_paused">已暂停</string>
+    <string name="workspace_resume">继续</string>
+    <string name="workspace_retry">重新整理</string>
+    <string name="workspace_failed">整理失败：%1$s</string>
+    <string name="workspace_empty">这个范围没有可整理的多张照片</string>
+    <string name="workspace_keep_all_action">保留所有</string>
+    <string name="workspace_auto_select">自动挑选</string>
+    <string name="workspace_cancel_selection">取消选择</string>
+    <string name="workspace_delete_n">删除 %1$d 张</string>
+    <string name="workspace_no_selection">点选要删除的照片</string>
+    <string name="workspace_tile_protected">该照片暂不支持清理</string>
+    <string name="workspace_compare_open">放大查看第 %1$d 张</string>
+    <string name="workspace_toggle_mark_delete">标记为待删除</string>
+    <string name="workspace_toggle_mark_keep">取消待删除标记</string>
+    <string name="workspace_auto_none">没有可自动挑选的照片</string>
+    <string name="workspace_auto_none_skipped">%1$d 组暂无推荐保留照片，未自动挑选</string>
+    <string name="workspace_group_auto_none">本组没有可自动挑选的照片</string>
+    <string name="workspace_group_no_recommendation">本组暂无推荐保留照片，未自动挑选</string>
+    <string name="workspace_selected_photos">已选照片</string>
+    <string name="workspace_remove_selected_photo">取消选择照片 %1$s</string>
+    <string name="workspace_staged_refresh_failed">已移入待删除 %1$d 张，列表刷新失败</string>
+    <string name="workspace_staged_toast">已移入待删除 %1$d 张</string>
+    <string name="workspace_view_pending">查看</string>
+    <string name="workspace_stage_failed">移入待删除失败，请重试</string>
+    <string name="workspace_stage_permission">权限不足，请重新授权后再试</string>
+    <string name="workspace_stage_protected">包含暂不支持清理的照片，无法移入待删除</string>
+    <string name="workspace_stage_source">照片已变化，请刷新后重试</string>
+
+    <!-- S16 放大比较页（ADR-0012） -->
+    <string name="compare_position_meta">第 %1$d / 共 %2$d 张 · %3$s</string>
+    <string name="compare_marked_chip">已标记 %1$d 张 · %2$s</string>
+    <string name="compare_marked_chip_count">已标记 %1$d 张</string>
+    <string name="compare_status_keep">保留</string>
+    <string name="compare_status_delete">待删除</string>
+    <string name="compare_status_protected">暂不支持清理</string>
+    <string name="compare_status_recommended">推荐</string>
+    <string name="compare_keep_action">保留</string>
+    <string name="compare_mark_delete_action">标记删除</string>
+    <string name="compare_keep_description">保留这张</string>
+    <string name="compare_mark_delete_description">标记为待删除</string>
+    <string name="compare_thumb_description">第 %1$d 张，共 %2$d 张，%3$s</string>
+    <string name="compare_state_marked">已标记待删除</string>
+    <string name="compare_state_kept">未标记待删除</string>
+    <!-- S16 第二批：上滑展开全组网格（DESIGN §5.2，S16-C/D 设计帧） -->
+    <string name="compare_expand_hint">上滑展开全部 %1$d 张</string>
+    <string name="compare_expand_header">全部 %1$d 张</string>
+    <string name="compare_collapse_hint">下滑收起</string>
+    <string name="compare_expand_description">展开全部 %1$d 张</string>
+    <string name="compare_collapse_description">收起全部 %1$d 张</string>
+    <string name="compare_expand_grid_open_label">打开第 %1$d 张</string>
+    <!-- S16 第三批：双图并排比较 + 单图局部/捏合缩放（ADR-0015） -->
+    <string name="compare_mode_open">对比照片</string>
+    <string name="compare_mode_title">对比照片</string>
+    <string name="compare_mode_meta">A 第 %1$d 张 · B 第 %2$d 张 · %3$s</string>
+    <string name="compare_mode_exit">退出对比</string>
+    <string name="compare_slot_a">A · 第 %1$d 张</string>
+    <string name="compare_slot_b">B · 第 %1$d 张</string>
+
+    <!-- Figma S12 home / S6 range -->
+    <string name="home_range_change">更改 ›</string>
+    <string name="home_similar_title">相似照片</string>
+    <string name="home_summary">%1$d 组 · %2$d 张 · %3$s</string>
+    <string name="home_start_organizing">开始整理</string>
+    <string name="home_range_title">选择范围</string>
+    <string name="home_range_current">当前：%1$s</string>
+    <string name="home_range_week">本周</string>
+    <string name="home_range_month">本月</string>
+    <string name="home_range_day">选择一天</string>
+    <string name="home_range_month_pick">选择月份</string>
+    <string name="home_range_custom">自定义</string>
+    <string name="home_range_cancel">取消</string>
+    <string name="home_range_confirm">确定</string>
+    <string name="home_range_to_today">周一至今天</string>
+    <string name="home_range_month_to_today">月初至今天</string>
+
+    <!-- Unified pending entry: home / similar page top-right, opens S15 -->
+    <string name="pending_entry">待删除 %1$d</string>
+
+    <!-- S15 待删除 (ADR-0010): default all selected, system dialog is the only confirmation -->
+    <string name="pending_select_photo">选择第 %1$d 张照片</string>
+    <string name="pending_deselect_photo">取消选择第 %1$d 张照片</string>
+    <string name="pending_photo_count">%1$d 张照片</string>
+    <string name="pending_preview_title">照片预览</string>
+    <string name="pending_preview_index">%1$d / %2$d</string>
+    <string name="pending_title">待删除</string>
+    <string name="pending_refresh">刷新</string>
+    <string name="pending_retry">重试</string>
+    <string name="pending_selected_meta">已选 %1$d 张 · %2$s</string>
+    <string name="pending_warning">系统确认后永久删除，无法恢复</string>
+    <string name="pending_stale_note">%1$d 张暂存照片已变化，仅可恢复</string>
+    <string name="pending_recovery_unverified">上次删除有 %1$d 张无法核实，仍保留待删除</string>
+    <string name="pending_cleaned_unavailable">%1$d 张暂存照片已不可访问，已恢复为不删除</string>
+    <string name="pending_max_note">单次最多删除 50 张</string>
+    <string name="pending_restore_n">恢复 %1$d 张</string>
+    <string name="pending_delete_n">删除 %1$d 张</string>
+    <string name="pending_deleted_n">已删除 %1$d 张</string>
+    <string name="pending_delete_unverified">未核实删除结果，请刷新</string>
+    <string name="pending_delete_failed">删除失败，请重试</string>
+    <string name="pending_cancelled">已取消，照片未删除</string>
+    <string name="pending_stale_refreshed">部分照片已变化，已刷新列表</string>
+    <string name="pending_launch_failed">无法启动系统删除，请重试</string>
+    <string name="pending_load_failed">加载失败，请刷新</string>
+    <string name="pending_restored_n">已恢复 %1$d 张</string>
+    <string name="pending_locked">删除处理中</string>
+    <string name="pending_verify">核对</string>
+    <string name="pending_empty_title">暂无待删除照片</string>
+    <string name="pending_empty_body">整理时勾选的照片会出现在这里</string>
+    <string name="pending_error_permission">权限不足，请重新授权后再试。</string>
+    <string name="pending_error_source">选择已变化，请刷新后重试。</string>
+    <string name="pending_error_protected">包含暂不支持清理或无法确认的照片，未执行删除。</string>
+    <string name="pending_error_too_many">每次最多 50 张，请先减少选择。</string>
+    <string name="pending_error_already">已有一个删除批次在处理中，请先核对。</string>
+    <string name="pending_error_unsupported">此设备暂不能完成删除；可到系统相册手动处理。</string>
+    <string name="pending_error_unexpected">操作失败：%1$s</string>
+
+    <!-- 0.4.0 privacy policy, settings and scan issue dialogs -->
+    <string name="privacy_policy_title">隐私政策</string>
+    <string name="privacy_policy_updated">更新于 %1$s</string>
+    <string name="privacy_policy_intro">我们只在本机整理照片。以下说明使用拾途时信息的处理方式。</string>
+    <string name="privacy_policy_photo_title">1. 照片与相册</string>
+    <string name="privacy_policy_photo_body">照片的索引、分析和推荐都在本机完成；不上传、不复制原件。</string>
+    <string name="privacy_policy_crash_title">2. 崩溃与诊断</string>
+    <string name="privacy_policy_crash_body">同意本政策后默认发送崩溃、ANR、App 版本、设备型号和崩溃前的操作阶段与计数，用于修复问题；不包含照片、人脸或位置信息。可在设置中关闭，也可手动导出本地诊断。</string>
+    <string name="privacy_policy_permission_title">3. 权限</string>
+    <string name="privacy_policy_permission_body">照片和视频权限用于建立相册与识别动态照片；视频不会展示或上传。</string>
+    <string name="privacy_policy_uninstall_title">4. 数据与卸载</string>
+    <string name="privacy_policy_uninstall_body">卸载或清除数据会丢失待删除记录、恢复记录和评分；系统相册里的原件不受影响。</string>
+    <string name="privacy_policy_export_title">5. 本机导出</string>
+    <string name="privacy_policy_export_body">诊断 zip 只在本机生成，由你主动分享。</string>
+    <string name="privacy_policy_rating_title">6. 评分反馈</string>
+    <string name="privacy_policy_rating_body">主动提交评分时，界面观感、功能满足、选片效果、运行速度、稳定性五项评分，以及 App 版本、机型和 Android 版本会发送到反馈服务器；不包含照片、人脸、位置或账号信息。</string>
+    <string name="privacy_policy_consent_note">继续即表示你已阅读并同意本政策。</string>
+    <string name="privacy_policy_agree">同意并继续</string>
+    <string name="privacy_policy_local_only">仅本地使用</string>
+    <string name="privacy_policy_date">2026-11-20</string>
+
+    <string name="home_more">更多</string>
+    <string name="home_settings">设置</string>
+    <string name="home_rate">打分</string>
+    <string name="home_feedback">反馈</string>
+
+    <string name="settings_title">设置</string>
+    <string name="about_title">关于</string>
+    <string name="settings_section_photos">照片</string>
+    <string name="settings_photo_access">照片权限</string>
+    <string name="settings_access_full">完整访问</string>
+    <string name="settings_access_partial">仅授权照片</string>
+    <string name="settings_photo_note">照片与整理结果仅保存在本机。</string>
+    <string name="settings_section_diagnostics">诊断</string>
+    <string name="settings_crash_upload">发送崩溃报告</string>
+    <string name="settings_export_diagnostics">导出诊断</string>
+    <string name="settings_export_chooser">导出诊断</string>
+    <string name="settings_export_failed">导出失败，请重试</string>
+    <string name="rating_title">给拾途打分</string>
+    <string name="rating_intro">五项各选 1–5 星，确认后发送给开发团队。只含评分、版本和设备信息。</string>
+    <string name="rating_aspect_ui">界面观感</string>
+    <string name="rating_aspect_features">功能满足</string>
+    <string name="rating_aspect_selection">选片效果</string>
+    <string name="rating_aspect_speed">运行速度</string>
+    <string name="rating_aspect_stability">稳定性</string>
+    <string name="rating_star_description">%1$s，%2$d 星</string>
+    <string name="rating_cancel">取消</string>
+    <string name="rating_send">发送</string>
+    <string name="rating_sending">发送中…</string>
+    <string name="rating_failed">发送失败，请检查网络后重试。</string>
+    <string name="rating_not_configured">未配置评分服务，开源本地构建不发送网络请求。</string>
+    <string name="rating_thanks">已收到，谢谢你的评分</string>
+    <string name="settings_privacy_notice">隐私说明</string>
+    <string name="settings_licenses">开源许可</string>
+    <string name="settings_uninstall">卸载与数据</string>
+    <string name="settings_version">版本</string>
+    <string name="settings_close">知道了</string>
+    <string name="settings_crash_off_note">关闭将在下次启动生效。</string>
+    <string name="settings_privacy_photos_title">照片与相册</string>
+    <string name="settings_privacy_photos_body">照片的索引、分析与推荐均在本机完成，不上传、不复制系统相册原件。</string>
+    <string name="settings_privacy_crash_title">崩溃与诊断</string>
+    <string name="settings_privacy_crash_body">同意隐私政策后默认开启崩溃报告，可在设置中关闭。报告包含崩溃、ANR、版本、设备型号和崩溃前的操作阶段与计数，不包含照片、人脸或位置信息；关闭至少下次启动生效。</string>
+    <string name="settings_privacy_permission_title">照片权限</string>
+    <string name="settings_privacy_permission_body">照片和视频权限用于建立相册与识别动态照片。视频不展示、不上传；仅授权的照片可被访问。</string>
+    <string name="settings_privacy_data_title">数据与卸载</string>
+    <string name="settings_privacy_data_body">卸载或清除 App 数据会丢失待删除记录、恢复记录与评分。系统相册里的原件不受影响。</string>
+    <string name="settings_privacy_export_title">本机导出</string>
+    <string name="settings_privacy_export_body">诊断 zip 只在本机生成，由你主动选择分享对象，不会自动上传。</string>
+    <string name="settings_privacy_rating_title">评分反馈</string>
+    <string name="settings_privacy_rating_body">只有在「更多 → 打分」中主动提交评分并确认后，五项评分与 App 版本、机型、Android 版本才会发送到反馈服务器；不含照片、人脸、位置或账号信息。</string>
+    <string name="settings_license_dependencies_title">应用依赖</string>
+    <string name="settings_license_dependencies_body">AndroidX / Jetpack Compose\nCoil / MediaPipe / LiteRT\nApache License 2.0</string>
+    <string name="settings_license_icons_title">图标</string>
+    <string name="settings_license_icons_body">Hugeicons Free · Stroke Rounded\nMIT License</string>
+    <string name="settings_license_diagnostics_title">诊断服务</string>
+    <string name="settings_license_diagnostics_body">阿里云 EMAS 崩溃分析\n遵循阿里云 SDK 及服务条款。</string>
+    <string name="settings_license_assets_title">模型与其他资产</string>
+    <string name="settings_license_assets_body">模型及图像处理资产的来源与许可随应用一并提供。</string>
+    <string name="settings_uninstall_dialog">卸载或清除 App 数据会丢失待删除记录、恢复记录与评分。\n\n系统相册里的原件不会因此被删除。</string>
+
+    <string name="workspace_scan_failed_title">整理失败</string>
+    <string name="workspace_scan_failed_body">没有可分析的照片，请检查权限后重试。</string>
+    <string name="workspace_scan_storage_title">存储空间不足</string>
+    <string name="workspace_scan_storage_body">清理手机空间后重试；已整理的照片不会丢失。</string>
+    <string name="workspace_scan_retry">重试</string>
+    <string name="workspace_scan_later">稍后</string>
+
+    <!-- Modern UI & multi-theme -->
+    <string name="settings_section_appearance">外观</string>
+    <string name="settings_theme">主题风格</string>
+    <string name="settings_theme_sheet_title">选择主题风格</string>
+    <string name="settings_theme_warm_modern">轻暖现代</string>
+    <string name="settings_theme_warm_modern_desc">默认风格，暖白画布配深青点缀</string>
+    <string name="settings_theme_system">跟随系统</string>
+    <string name="settings_theme_system_desc">浅色用极简浅色，深色自动切换暗室</string>
+    <string name="settings_theme_gallery_light">极简浅色</string>
+    <string name="settings_theme_gallery_light_desc">纯净浅灰白画廊风格，专注照片本身</string>
+    <string name="settings_theme_gallery_dark">深色暗室</string>
+    <string name="settings_theme_gallery_dark_desc">深黑沉浸画布，夜间看图对比更清晰</string>
+
+    <string name="home_quick_recent">最近7天</string>
+    <string name="home_quick_month">本月</string>
+    <string name="home_quick_pick_month">按月选择</string>
+    <string name="home_quick_custom">自定义</string>
+    <string name="home_showcase_badge">精选</string>
+    <string name="home_offline_title">全流程本机离线处理</string>
+    <string name="home_offline_body">照片与整理结果仅保存在手机</string>
+    <string name="home_cleanup_recent">最近 7 天已清理 %1$d 张 · 释放约 %2$s</string>
+    <string name="home_cleanup_recent_no_size">最近 7 天已清理 %1$d 张</string>
+    <string name="home_month_label">%1$d年%2$d月</string>
+    <string name="home_month_photo_count">%1$d 张</string>
+
+    <string name="workspace_keep_all_short">全保留</string>
+    <string name="workspace_auto_select_short">自动挑</string>
+    <string name="workspace_recommended_badge">推荐</string>
+
+    <string name="permission_point_local">索引与推荐全部在本机完成，不上传原图</string>
+    <string name="permission_point_video">视频权限仅用于识别动态照片，不会展示</string>
+    <string name="permission_point_confirm">清理前始终经待删除复核与系统确认</string>
+
+    <!-- First-run intro (three pages, shown once before privacy consent) -->
+    <string name="onboarding_skip">跳过</string>
+    <string name="onboarding_continue">继续</string>
+    <string name="onboarding_start">开始整理</string>
+    <string name="onboarding_algo_kicker">本机视觉算法</string>
+    <string name="onboarding_select_title">四张日落，\n只留一张。</string>
+    <string name="onboarding_select_body">自动归组，挑出光线最稳的那张。</string>
+    <string name="onboarding_select_group">1 组 · 4 张</string>
+    <string name="onboarding_select_pick">推荐 1 张</string>
+    <string name="onboarding_local_title">照片不出手机。</string>
+    <string name="onboarding_local_body">整理在本机算，照片不上传。</string>
+    <string name="onboarding_local_note">关掉网络，照样能整理。</string>
+    <string name="onboarding_local_seal">本机</string>
+    <string name="onboarding_local_seal_sub">处理</string>
+    <string name="onboarding_free_title">功能免费，\n源码公开。</string>
+    <string name="onboarding_free_body">只做选片这一件事。</string>
+    <string name="onboarding_free_limit_title">不限张数</string>
+    <string name="onboarding_free_limit_body">不锁功能，照片再多也能整理。</string>
+    <string name="onboarding_free_oss_title">代码放在 GitHub</string>
+    <string name="onboarding_free_oss_body">挑片规则都在里面。</string>
+    <string name="onboarding_free_account_title">不用账号</string>
+    <string name="onboarding_free_account_body">不注册，打开就用。</string>
+    <!-- 意见反馈：设置弹窗 + 设备邮件应用 -->
+    <string name="settings_privacy_feedback_title">意见反馈</string>
+    <string name="settings_privacy_feedback_body">反馈由你主动填写并点击发送，会打开设备上已安装的邮件应用，收件人、主题与正文已预填，由你在邮件应用中确认发出。内容包含星级评价、所选原因、文字描述，以及应用版本与算法版本、机型与系统版本、语言与屏幕、照片权限状态、可用存储与内存、发送时间等环境信息；不包含照片、缩略图、人脸、相册路径或文件名，也不含设备唯一标识与账号。应用本身不上传反馈内容。</string>
+    <string name="privacy_policy_feedback_title">意见反馈</string>
+    <string name="privacy_policy_feedback_body">设置中的「意见反馈」由你主动填写并点击发送，会打开设备上已安装的邮件应用，收件人、主题与正文已预填，由你在邮件应用中确认发出。内容包含星级评价、所选原因、文字描述，以及应用版本与算法版本、机型与系统版本、语言与屏幕、照片权限状态、可用存储与内存、发送时间等环境信息；不包含照片、缩略图、人脸、相册路径或文件名，也不含设备唯一标识与账号。应用本身不上传反馈内容，也不记录是否已发出。</string>
+
+    <string name="feedback_title">意见反馈</string>
+    <string name="feedback_to_label">反馈邮箱</string>
+    <string name="feedback_email_unset">未配置</string>
+    <string name="feedback_meta_note">随反馈附带：版本、机型、系统、算法、权限、存储、语言与时间等环境信息，不含照片。</string>
+    <string name="feedback_rating_label">整体评价</string>
+    <string name="feedback_star_label">%1$d 星</string>
+    <string name="feedback_reasons_label">原因（可多选，选中后写入下方）</string>
+    <string name="feedback_hint">想补充的都可以写在这里</string>
+    <string name="feedback_privacy_note">点发送将打开邮件应用，由你确认发出。</string>
+    <string name="feedback_subject">【TripPick 反馈】%1$s</string>
+    <string name="feedback_send">发送</string>
+    <string name="feedback_cancel">取消</string>
+    <string name="feedback_open_mail">请在邮件应用中确认发送</string>
+    <string name="feedback_no_mail_app">未找到邮件应用，反馈内容已复制</string>
+    <string name="feedback_not_configured">未配置反馈邮箱，暂时无法发送</string>
+
+    <string-array name="feedback_reasons_bad">
+        <item>推荐不准</item>
+        <item>分析太慢</item>
+        <item>不会用</item>
+        <item>担心误删</item>
+        <item>卡顿闪退</item>
+    </string-array>
+
+</resources>

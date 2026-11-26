@@ -1,0 +1,35 @@
+name: Bug / 机型兼容反馈
+description: 反馈闪退、选片异常、动态照片或系统删除兼容问题
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！**请勿上传包含个人隐私的真实照片或设备序列号。**
+  - type: input
+    id: device
+    attributes:
+      label: 设备型号与系统版本
+      placeholder: 例如：HUAWEI P60 / HarmonyOS 4.2（或 Pixel 8 / Android 15）
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: TripPick 版本
+      placeholder: 例如：0.4.2 (21) 或对应 commit hash
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤
+      placeholder: 1. 打开... 2. 点击... 3. 实际发生...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望表现
+    validations:
+      required: false

@@ -1,0 +1,17 @@
+name: 功能建议
+description: 提出新功能、选片体验改进或多语言支持建议
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 解决什么使用痛点？
+      placeholder: 描述你在整理旅行照片时遇到的真实场景
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的方案或交互
+    validations:
+      required: true
