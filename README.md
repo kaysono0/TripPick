@@ -8,6 +8,12 @@
   </p>
 
   <p>
+    <a href="https://github.com/kaysono0/TripPick/actions/workflows/ci.yml">
+      <img src="https://github.com/kaysono0/TripPick/actions/workflows/ci.yml/badge.svg" alt="Android CI" />
+    </a>
+    <a href="https://github.com/kaysono0/TripPick/releases/latest">
+      <img src="https://img.shields.io/github/v/release/kaysono0/TripPick?style=flat-square&color=0A665C&label=Download%20APK" alt="Download APK" />
+    </a>
     <img src="https://img.shields.io/badge/Platform-Android%2011%2B%20(API%2030%2B)-0A665C?style=flat-square&logo=android&logoColor=white" alt="Android 11+" />
     <img src="https://img.shields.io/badge/Kotlin-2.0-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
     <img src="https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
@@ -101,6 +107,10 @@ flowchart LR
 
 ## 🚀 快速开始
 
+### 直接下载 APK 体验
+
+不想配置编译环境？前往 [GitHub Releases](https://github.com/kaysono0/TripPick/releases/latest) 下载最新的 `arm64-v8a` 安装包（附 `SHA256SUMS.txt` 校验），安装即可完全离线使用。
+
 ### 环境要求
 
 - Android Studio Ladybug / Meerkat 或更高版本
@@ -112,7 +122,7 @@ flowchart LR
 开源构建**不需要任何 API Key、签名密钥或后端配置**，直接编译即可运行 100% 离线版本：
 
 ```bash
-git clone https://github.com/<your-username>/TripPick.git
+git clone https://github.com/kaysono0/TripPick.git
 cd TripPick
 
 # 可选：查看可配置项（全部留空即为纯离线构建）

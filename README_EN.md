@@ -8,6 +8,12 @@
   </p>
 
   <p>
+    <a href="https://github.com/kaysono0/TripPick/actions/workflows/ci.yml">
+      <img src="https://github.com/kaysono0/TripPick/actions/workflows/ci.yml/badge.svg" alt="Android CI" />
+    </a>
+    <a href="https://github.com/kaysono0/TripPick/releases/latest">
+      <img src="https://img.shields.io/github/v/release/kaysono0/TripPick?style=flat-square&color=0A665C&label=Download%20APK" alt="Download APK" />
+    </a>
     <img src="https://img.shields.io/badge/Platform-Android%2011%2B%20(API%2030%2B)-0A665C?style=flat-square&logo=android&logoColor=white" alt="Android 11+" />
     <img src="https://img.shields.io/badge/Kotlin-2.0-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
     <img src="https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
@@ -98,6 +104,10 @@ Read our full privacy commitment in [PRIVACY.md](PRIVACY.md).
 
 ## 🚀 Quick Start
 
+### Download APK
+
+Want to try it right away? Grab the latest `arm64-v8a` APK (with `SHA256SUMS.txt`) from [GitHub Releases](https://github.com/kaysono0/TripPick/releases/latest).
+
 ### Prerequisites
 
 - Android Studio Ladybug / Meerkat or newer
@@ -109,7 +119,7 @@ Read our full privacy commitment in [PRIVACY.md](PRIVACY.md).
 Open-source builds require **no API keys, signing keys, or backend services**:
 
 ```bash
-git clone https://github.com/<your-username>/TripPick.git
+git clone https://github.com/kaysono0/TripPick.git
 cd TripPick
 
 # Optional: inspect optional local properties (all blank = 100% offline build)

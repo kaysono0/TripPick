@@ -11,7 +11,7 @@
 无需任何 API Key 或签名配置：
 
 ```bash
-git clone https://github.com/<your-username>/TripPick.git
+git clone https://github.com/kaysono0/TripPick.git
 cd TripPick
 
 ./gradlew :app:testDebugUnitTest :app:assembleDebug
